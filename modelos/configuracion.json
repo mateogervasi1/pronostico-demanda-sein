@@ -1,0 +1,46 @@
+{
+  "lookback": 14,
+  "horizontes": [
+    1,
+    7
+  ],
+  "variables": [
+    "demanda_mw_prom",
+    "temp_lima_c",
+    "humedad_lima_pct",
+    "radiacion_solar_mj",
+    "es_feriado",
+    "feriado_dia_siguiente",
+    "domingo_dia_siguiente"
+  ],
+  "objetivo": "demanda_mw_prom",
+  "unidades": "MW",
+  "ultima_fecha": "2026-11-30",
+  "particion": {
+    "n_train": 1256,
+    "n_val": 1525,
+    "N": 1795
+  },
+  "configuraciones": {
+    "A": {
+      "unidades": 32,
+      "dropout": 0.0
+    },
+    "B": {
+      "unidades": 64,
+      "dropout": 0.2
+    }
+  },
+  "config_elegida": {
+    "Univariado | MLP": "A",
+    "Univariado | RNN": "B",
+    "Univariado | LSTM": "B",
+    "Univariado | GRU": "A",
+    "Multivariado | MLP": "B",
+    "Multivariado | RNN": "B",
+    "Multivariado | LSTM": "A",
+    "Multivariado | GRU": "B"
+  },
+  "modelo_elegido_h1": "GRU / multivariado",
+  "modelo_elegido_h7": "GRU / multivariado"
+}

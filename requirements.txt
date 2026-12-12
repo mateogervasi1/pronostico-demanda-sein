@@ -1,0 +1,14 @@
+# Aplicación Streamlit y notebooks
+streamlit>=1.68
+plotly>=6.0
+pandas>=2.2
+numpy>=1.26
+scikit-learn==1.9.1          # misma versión con la que se guardaron los escaladores
+joblib>=1.4
+holidays>=0.60               # incluye los feriados agregados en el Perú desde 2022
+statsmodels>=0.14
+matplotlib>=3.8
+
+# TensorFlow: versión solo CPU en Linux (Streamlit Cloud); versión normal en Windows y Mac
+tensorflow-cpu==2.22.0 ; sys_platform == "linux"
+tensorflow>=2.20 ; sys_platform != "linux"
